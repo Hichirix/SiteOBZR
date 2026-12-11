@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Терроризм и экстремизм — закон, сроки, отличия</title>
+<meta name="description" content="Правовой разбор: что такое терроризм и экстремизм, статьи УК РФ, сроки наказания, сходства и отличия, профилактика и куда обращаться.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2f3ee;
+  --paper2:#e8eae3;
+  --ink:#14171e;
+  --ink-soft:#454b58;
+  --line:#c6c9c0;
+  --red:#b5121b;
+  --red-deep:#7d0c13;
+  --blue:#1d2f52;
+  --amber:#f0b41e;
+  --green:#2f5c41;
+  --serif:'PT Serif', Georgia, serif;
+  --disp:'Oswald', 'Arial Narrow', sans-serif;
+  --mono:'IBM Plex Mono', monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--serif);
+  font-size:17px;
+  line-height:1.65;
+  overflow-x:hidden;
+}
+::selection{background:var(--red);color:#fff}
+img{max-width:100%}
+a{color:inherit}
+section{scroll-margin-top:92px}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+button{font-family:inherit;cursor:pointer}
+
+/* ---- noise overlay ---- */
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:998;opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---- top strip + header ---- */
+.topstrip{
+  background:var(--ink);color:#cfd2d8;font-family:var(--mono);font-size:11px;
+  letter-spacing:.12em;text-transform:uppercase;padding:7px 0;
+  display:flex;justify-content:space-between;gap:16px;
+}
+.topstrip .dot{display:inline-block;width:7px;height:7px;background:var(--red);border-radius:50%;margin-right:8px;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(181,18,27,.6)}50%{box-shadow:0 0 0 6px rgba(181,18,27,0)}}
+header.site{
+  position:sticky;top:0;z-index:100;background:var(--paper);
+  border-bottom:2px solid var(--ink);
+}
+.nav{display:flex;align-items:center;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-badge{
+  width:42px;height:42px;background:var(--ink);color:var(--paper);
+  font-family:var(--disp);font-weight:700;font-size:18px;letter-spacing:.05em;
+  display:flex;align-items:center;justify-content:center;flex:none;
+  box-shadow:4px 4px 0 var(--red);
+}
+.brand-name{font-family:var(--disp);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:15px;line-height:1.15}
+.brand-name small{display:block;font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.16em;color:var(--red)}
+.nav-links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{
+  font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  text-decoration:none;padding:9px 12px;position:relative;white-space:nowrap;color:var(--ink);
+}
+.nav-links a::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav-links a:hover::after{transform:scaleX(1)}
+
+/* ---- hero ---- */
+.hero{position:relative;padding:72px 0 64px;border-bottom:2px solid var(--ink);
+  background-image:
+    linear-gradient(rgba(20,23,30,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20,23,30,.05) 1px, transparent 1px);
+  background-size:56px 56px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:22px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:34px;height:2px;background:var(--red)}
+h1{
+  font-family:var(--disp);font-weight:600;text-transform:uppercase;
+  font-size:clamp(2.9rem,7.4vw,6.2rem);line-height:.98;letter-spacing:.01em;margin-bottom:26px;
+}
+h1 .amp{color:var(--red)}
+.lede{font-size:1.13rem;color:var(--ink-soft);max-width:56ch}
+.lede b{color:var(--ink)}
+.hero-stats{display:flex;margin-top:40px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.hstat{flex:1;padding:18px 18px 16px;border-left:1px solid var(--line)}
+.hstat:first-child{border-left:none;padding-left:0}
+.hstat .n{font-family:var(--disp);font-weight:700;font-size:clamp(1.9rem,3.4vw,2.9rem);line-height:1;color:var(--red)}
+.hstat:nth-child(2) .n{color:var(--blue)}
+.hstat .t{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-top:8px;line-height:1.5}
+
+/* dossier card */
+.dossier{position:relative;transform:rotate(-1.3deg)}
+.dossier-card{
+  background:#fbfbf7;border:2px solid var(--ink);box-shadow:10px 10px 0 rgba(20,23,30,.85);
+  padding:0 0 26px;
+}
+.dossier-head{
+  background:var(--ink);color:var(--paper);display:flex;justify-content:space-between;align-items:center;
+  padding:12px 20px;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+}
+.dossier-head .no{color:var(--amber)}
+.dossier-body{padding:24px 24px 0}
+.def{border-left:4px solid var(--red);padding:2px 0 2px 16px;margin-bottom:22px}
+.def.blue{border-left-color:var(--blue)}
+.def .src{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:6px}
+.def.blue .src{color:var(--blue)}
+.def p{font-size:.97rem;line-height:1.6}
+.dossier-foot{margin:8px 24px 0;padding-top:14px;border-top:1px dashed var(--line);font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.stamp{
+  position:absolute;right:-18px;bottom:-26px;
+  border:3px solid var(--red);color:var(--red);padding:10px 18px;
+  font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:1.05rem;
+  background:rgba(251,251,247,.9);
+  opacity:0;transform:rotate(-9deg) scale(1.9);pointer-events:none;
+}
+.stamp.in{opacity:1;transform:rotate(-9deg) scale(1);transition:opacity .12s, transform .34s cubic-bezier(.34,1.56,.64,1)}
+.watermark{
+  position:absolute;right:-40px;top:30px;font-family:var(--disp);font-weight:700;font-size:clamp(10rem,22vw,20rem);
+  line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(20,23,30,.07);pointer-events:none;user-select:none;z-index:0;
+}
+
+/* ---- ticker ---- */
+.ticker{background:var(--ink);color:var(--amber);border-bottom:2px solid var(--ink);overflow:hidden;padding:13px 0}
+.ticker-track{display:flex;width:max-content;animation:tick 36s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.tk{font-family:var(--disp);font-weight:500;font-size:.95rem;letter-spacing:.09em;text-transform:uppercase;white-space:nowrap;padding:0 14px}
+.tk-d{color:var(--red);font-size:.8rem;align-self:center}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---- sections ---- */
+.sec{padding:96px 0;border-bottom:2px solid var(--ink)}
+.sec-kicker{display:flex;align-items:baseline;gap:18px;margin-bottom:14px}
+.sec-no{font-family:var(--mono);font-size:13px;color:var(--red);letter-spacing:.2em}
+.sec-title{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.04}
+.lm{overflow:hidden}
+.lm > span{display:inline-block;transform:translateY(115%);transition:transform .85s cubic-bezier(.2,.7,.2,1)}
+.lm.in > span{transform:none}
+.sec-sub{color:var(--ink-soft);max-width:64ch;margin-top:16px}
+
+/* reveal */
+[data-rv]{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+[data-rv].in{opacity:1;transform:none}
+
+/* ---- concepts ---- */
+.concepts{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:48px}
+.concept{border:2px solid var(--ink);background:#fbfbf7;display:flex;flex-direction:column}
+.concept-head{padding:20px 26px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.concept.ter .concept-head{background:var(--red);color:#fff}
+.concept.ext .concept-head{background:var(--blue);color:#fff}
+.concept-head h3{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:1.7rem;letter-spacing:.03em}
+.concept-head .law{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;text-align:right}
+.concept-body{padding:26px;flex:1}
+.concept blockquote{font-style:italic;font-size:1.02rem;border-left:3px solid currentColor;padding-left:16px;margin-bottom:22px}
+.concept.ter blockquote{color:var(--red-deep)}
+.concept.ext blockquote{color:var(--blue)}
+.concept h4{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.chips li{font-family:var(--mono);font-size:11.5px;border:1px solid var(--ink);padding:6px 10px;letter-spacing:.02em;transition:background .2s,color .2s}
+.concept.ter .chips li:hover{background:var(--red);color:#fff}
+.concept.ext .chips li:hover{background:var(--blue);color:#fff}
+ul.marks{list-style:none;margin-top:4px}
+ul.marks li{padding:9px 0 9px 26px;position:relative;border-bottom:1px dashed var(--line);font-size:.98rem}
+ul.marks li:last-child{border-bottom:none}
+ul.marks li::before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px;background:var(--red)}
+.concept.ext ul.marks li::before{background:var(--blue)}
+.fact{margin-top:22px;padding:14px 16px;background:var(--paper2);border-left:3px solid var(--amber);font-size:.93rem}
+.relate{
+  margin-top:38px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);
+  padding:30px 34px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;
+}
+.relate .sign{font-family:var(--disp);font-weight:700;font-size:2.6rem;color:var(--amber)}
+.relate p{font-size:1.08rem}
+.relate em{color:var(--amber);font-style:normal;font-weight:700}
+
+/* ---- responsibility (dark) ---- */
+.sec.dark{background:var(--ink);color:#e7e8e2;border-bottom-color:var(--ink)}
+.sec.dark .sec-title{color:#f2f3ee}
+.sec.dark .sec-sub{color:#a9adb8}
+.resp-grid{display:grid;grid-template-columns:340px 1fr;gap:56px;margin-top:52px;align-items:start}
+.resp-left{position:sticky;top:110px}
+.resp-left p{color:#c3c6ce;font-size:.98rem;margin-bottom:20px}
+.age-block{border:1px solid rgba(242,243,238,.25);padding:18px;margin-top:8px}
+.age-block .row{display:flex;gap:14px;align-items:baseline;padding:8px 0}
+.age-block .row + .row{border-top:1px dashed rgba(242,243,238,.2)}
+.age-block .a{font-family:var(--disp);font-weight:700;font-size:1.9rem;color:var(--amber)}
+.age-block .d{font-size:.9rem;color:#c3c6ce}
+.conseq{margin-top:22px}
+.conseq h4{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.conseq li{list-style:none;padding:7px 0 7px 20px;position:relative;font-size:.92rem;color:#c3c6ce}
+.conseq li::before{content:"▸";position:absolute;left:0;color:var(--red)}
+
+.tabs{display:flex;gap:0;border:1px solid rgba(242,243,238,.25);width:fit-content;margin-bottom:26px}
+.tab{
+  background:none;border:none;color:#c3c6ce;font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.14em;text-transform:uppercase;padding:11px 18px;border-left:1px solid rgba(242,243,238,.25);
+  transition:background .25s,color .25s;
+}
+.tab:first-child{border-left:none}
+.tab.active{background:var(--red);color:#fff}
+.tab:hover:not(.active){background:rgba(242,243,238,.08)}
+
+.row{
+  display:grid;grid-template-columns:120px 1fr 130px;gap:22px;align-items:center;
+  background:#1a1e27;border:1px solid rgba(242,243,238,.12);border-left:4px solid transparent;
+  padding:20px 22px;margin-bottom:12px;transition:transform .3s,border-color .3s,opacity .25s;
+}
+.row:hover{transform:translateX(8px);border-left-color:var(--red)}
+.row[data-cat="ext"]:hover{border-left-color:var(--blue)}
+.row[data-cat="adj"]:hover{border-left-color:var(--amber)}
+.row-hide{opacity:0;transform:translateY(10px)}
+.row-art{font-family:var(--mono);font-size:14px;font-weight:600;letter-spacing:.04em}
+.row-art .cat{display:block;font-size:9.5px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;margin-top:5px;color:#8a8f9c}
+.row[data-cat="ter"] .row-art{color:#ff6b71}
+.row[data-cat="ext"] .row-art{color:#8fa7de}
+.row[data-cat="adj"] .row-art{color:var(--amber)}
+.row h4{font-family:var(--disp);font-weight:500;font-size:1.15rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:4px}
+.row .desc{font-size:.9rem;color:#a9adb8;line-height:1.5;margin-bottom:12px}
+.pen-label{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#e7e8e2;display:block;margin-bottom:7px}
+.pen-bar{height:8px;background:rgba(242,243,238,.1);overflow:hidden}
+.pen-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red-deep),var(--red));transition:width 1.1s cubic-bezier(.2,.7,.2,1) .15s}
+.pen-bar i.life{background:repeating-linear-gradient(45deg,var(--red) 0 7px,var(--red-deep) 7px 14px)}
+.row.in .pen-bar i{width:var(--w)}
+.row-max{font-family:var(--disp);font-weight:700;font-size:1.25rem;text-transform:uppercase;text-align:right;color:#f2f3ee}
+.row-max.life{color:var(--red)}
+.row-max small{display:block;font-family:var(--mono);font-size:9.5px;font-weight:400;letter-spacing:.14em;color:#8a8f9c;margin-top:4px}
+
+.koap{margin-top:34px;border:1px dashed rgba(242,243,238,.35);padding:26px 28px}
+.koap h4{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
+.koap-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.koap-item{border-left:3px solid var(--amber);padding-left:14px}
+.koap-item .k{font-family:var(--disp);font-weight:500;text-transform:uppercase;font-size:1rem}
+.koap-item p{font-size:.9rem;color:#a9adb8;margin-top:4px}
+.koap .warn{margin-top:18px;font-size:.92rem;color:#e7e8e2}
+.koap .warn b{color:var(--amber)}
+
+/* ---- compare ---- */
+.switch{display:flex;border:2px solid var(--ink);width:fit-content;margin:40px auto 42px;background:#fbfbf7}
+.sw-btn{
+  background:none;border:none;font-family:var(--disp);font-weight:600;text-transform:uppercase;
+  font-size:1.1rem;letter-spacing:.08em;padding:14px 36px;transition:background .3s,color .3s;
+}
+.sw-btn + .sw-btn{border-left:2px solid var(--ink)}
+.sw-btn.active{background:var(--ink);color:var(--paper)}
+.sw-btn:not(.active):hover{background:var(--paper2)}
+.panel{display:none}
+.panel.show{display:block;animation:fadeUp .5s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.sim-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--ink);border:2px solid var(--ink)}
+.sim{background:#fbfbf7;padding:24px 26px;display:flex;gap:18px;transition:background .25s}
+.sim:hover{background:var(--paper2)}
+.sim .num{font-family:var(--disp);font-weight:700;font-size:1.7rem;color:var(--red);flex:none;line-height:1}
+.sim h5{font-family:var(--disp);font-weight:500;text-transform:uppercase;font-size:1rem;letter-spacing:.05em;margin-bottom:5px}
+.sim p{font-size:.92rem;color:var(--ink-soft)}
+
+.tbl-wrap{overflow-x:auto;border:2px solid var(--ink);background:#fbfbf7}
+table{width:100%;border-collapse:collapse;min-width:720px}
+th{
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  background:var(--ink);color:var(--paper);padding:14px 18px;text-align:left;font-weight:500;
+}
+th:nth-child(2){color:#ff8b8f}
+th:nth-child(3){color:#9db5e8}
+td{padding:15px 18px;border-top:1px solid var(--line);font-size:.95rem;vertical-align:top}
+td:first-child{font-family:var(--disp);font-weight:500;text-transform:uppercase;font-size:.9rem;letter-spacing:.05em;width:200px}
+tr:hover td{background:var(--paper2)}
+.verdict{margin-top:36px;text-align:center;font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,2.4vw,1.5rem)}
+.verdict b{color:var(--red);font-style:normal}
+
+/* ---- prevention ---- */
+.steps{margin-top:48px;position:relative}
+.steps::before{content:"";position:absolute;left:27px;top:14px;bottom:14px;width:2px;background:repeating-linear-gradient(var(--ink) 0 8px,transparent 8px 16px)}
+.step{display:grid;grid-template-columns:56px 1fr;gap:26px;padding:0 0 34px;position:relative}
+.step:last-child{padding-bottom:0}
+.step-no{
+  width:56px;height:56px;background:var(--paper);border:2px solid var(--ink);
+  font-family:var(--disp);font-weight:700;font-size:1.3rem;display:flex;align-items:center;justify-content:center;
+  position:relative;z-index:1;transition:background .3s,color .3s,box-shadow .3s;
+}
+.step:hover .step-no{background:var(--red);color:#fff;box-shadow:5px 5px 0 var(--ink)}
+.step:last-child .step-no{background:var(--red);color:#fff}
+.step h4{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:1.25rem;letter-spacing:.04em;margin:12px 0 6px}
+.step p{color:var(--ink-soft);max-width:70ch;font-size:.99rem}
+.step .risk{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);border:1px solid var(--red);padding:4px 10px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:56px}
+.flag-card{border:2px solid var(--ink);background:#fbfbf7}
+.flag-card.red{border-color:var(--red)}
+.flag-card .fc-head{padding:16px 24px;font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:1.15rem;letter-spacing:.06em;border-bottom:2px solid var(--ink)}
+.flag-card.red .fc-head{background:var(--red);color:#fff;border-bottom:none}
+.flag-card.green .fc-head{background:var(--blue);color:#fff;border-bottom:none}
+.flag-card ul{list-style:none;padding:22px 24px}
+.flag-card li{padding:9px 0 9px 26px;position:relative;font-size:.96rem;border-bottom:1px dashed var(--line)}
+.flag-card li:last-child{border-bottom:none}
+.flag-card.red li::before{content:"!";position:absolute;left:0;top:9px;width:15px;height:15px;background:var(--red);color:#fff;font-family:var(--mono);font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.flag-card.green li::before{content:"→";position:absolute;left:0;color:var(--blue);font-weight:700}
+
+/* ---- emergency ---- */
+.sec.alert{background:var(--red);color:#fdf8f4;border-bottom:none}
+.sec.alert .sec-no{color:var(--amber)}
+.sec.alert .sec-sub{color:#f6cfd2}
+.alert-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:48px;align-items:start}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact{
+  border:2px solid rgba(253,248,244,.75);padding:22px 22px 18px;background:rgba(125,12,19,.35);
+  transition:transform .3s,background .3s;
+}
+.contact:hover{transform:translateY(-6px);background:var(--red-deep)}
+.contact .num{font-family:var(--disp);font-weight:700;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1;letter-spacing:.02em}
+.contact .who{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;margin:10px 0 6px;color:var(--amber)}
+.contact p{font-size:.86rem;color:#f6cfd2;line-height:1.5}
+.rules{border:2px solid rgba(253,248,244,.75);padding:28px}
+.rules h3{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:1.35rem;letter-spacing:.05em;margin-bottom:18px}
+.rules ol{list-style:none;counter-reset:r}
+.rules li{counter-increment:r;padding:11px 0 11px 44px;position:relative;border-top:1px dashed rgba(253,248,244,.4);font-size:.98rem}
+.rules li::before{
+  content:counter(r);position:absolute;left:0;top:10px;width:28px;height:28px;
+  border:2px solid var(--amber);color:var(--amber);font-family:var(--disp);font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-size:.95rem;
+}
+.alert-note{margin-top:26px;font-size:.92rem;color:#f6cfd2;border-left:3px solid var(--amber);padding-left:14px}
+.alert-note b{color:#fff}
+
+/* ---- footer ---- */
+footer{background:var(--ink);color:#a9adb8;padding:64px 0 34px}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:44px;margin-bottom:44px}
+footer h5{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
+footer p,footer li{font-size:.9rem;line-height:1.65}
+footer ul{list-style:none}
+footer li{padding:5px 0;border-bottom:1px dashed rgba(242,243,238,.15)}
+.foot-brand{font-family:var(--disp);font-weight:600;text-transform:uppercase;color:#f2f3ee;font-size:1.3rem;margin-bottom:14px}
+.foot-bottom{border-top:1px solid rgba(242,243,238,.15);padding-top:22px;display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;flex-wrap:wrap}
+
+/* back to top */
+.to-top{
+  position:fixed;right:22px;bottom:22px;z-index:90;background:var(--ink);color:var(--paper);
+  border:2px solid var(--ink);font-family:var(--mono);font-size:11px;letter-spacing:.14em;
+  padding:12px 16px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;transform:translateY(10px);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--red);border-color:var(--red)}
+
+/* ---- responsive ---- */
+@media (max-width:980px){
+  .hero-grid,.concepts,.resp-grid,.two-col,.alert-grid,.sim-grid{grid-template-columns:1fr}
+  .resp-left{position:static}
+  .relate{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;gap:12px}
+  .row-max{text-align:left}
+  .watermark{display:none}
+  .hero-stats{flex-direction:column}
+  .hstat{border-left:none;border-top:1px solid var(--line);padding-left:0}
+  .hstat:first-child{border-top:none}
+  .koap-grid,.contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .topstrip span:last-child{display:none}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .ticker-track{animation:none;flex-wrap:wrap}
+  [data-rv]{opacity:1;transform:none}
+  .lm > span{transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topstrip container">
+  <span><span class="dot"></span>Просветительский правовой материал · 12.12.2026</span>
+  <span>Знание закона — часть личной безопасности</span>
+</div>
+
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="#top">
+      <span class="brand-badge">УК</span>
+      <span class="brand-name">Закон и ответственность<small>терроризм · экстремизм</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#concepts">Понятия</a>
+      <a href="#responsibility">Статьи и сроки</a>
+      <a href="#compare">Сравнение</a>
+      <a href="#prevention">Профилактика</a>
+      <a href="#alert">Куда звонить</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <span class="watermark" aria-hidden="true">УК</span>
+  <div class="container hero-grid">
+    <div>
+      <div class="kicker">Уголовный кодекс РФ · ФЗ №35 · ФЗ №114</div>
+      <h1>
+        <span class="scr" data-text="Терроризм">Терроризм</span><br>
+        <span class="amp">&amp;</span> <span class="scr" data-text="Экстремизм">Экстремизм</span>
+      </h1>
+      <p class="lede">Это не абстрактные слова из новостей, а конкретные составы преступлений с конкретными сроками — <b>вплоть до пожизненного лишения свободы</b>. Ниже — разбор по статьям: что закон считает преступлением, какое наказание предусмотрено, чем два понятия отличаются и как не оказаться вовлечённым.</p>
+      <div class="hero-stats">
+        <div class="hstat" data-rv>
+          <div class="n">∞</div>
+          <div class="t">Пожизненное лишение свободы — максимум по ст. 205 УК РФ</div>
+        </div>
+        <div class="hstat" data-rv style="--d:.15s">
+          <div class="n"><span data-count="14">0</span></div>
+          <div class="t">лет — с этого возраста наступает ответственность за теракт</div>
+        </div>
+        <div class="hstat" data-rv style="--d:.3s">
+          <div class="n">≈<span data-count="20">0</span></div>
+          <div class="t">форм деятельности признаются экстремистскими по ФЗ №114</div>
+        </div>
+      </div>
+    </div>
+    <div class="dossier" data-rv style="--d:.2s">
+      <div class="dossier-card">
+        <div class="dossier-head"><span>Сводка · определения</span><span class="no">ФЗ-35 / 114</span></div>
+        <div class="dossier-body">
+          <div class="def">
+            <span class="src">Терроризм — п. 1 ст. 3 ФЗ №35-ФЗ от 06.03.2006</span>
+            <p>Идеология насилия и практика воздействия на принятие решений органами власти, связанные с устрашением населения и иными противоправными насильственными действиями.</p>
+          </div>
+          <div class="def blue">
+            <span class="src">Экстремистская деятельность — ст. 1 ФЗ №114-ФЗ от 25.07.2002</span>
+            <p>Широкий перечень деяний: от насильственного изменения основ конституционного строя до возбуждения розни, пропаганды исключительности и распространения запрещённых материалов — около 20 форм.</p>
+          </div>
+        </div>
+        <div class="dossier-foot">Источник: действующее законодательство РФ</div>
+      </div>
+      <div class="stamp" data-stamp>Преследуется<br>по закону</div>
+    </div>
+  </div>
+</section>
+
+<!-- ticker -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="tk">Ст. 205 УК РФ: от 10 лет до пожизненного лишения свободы</span><span class="tk-d">✦</span>
+    <span class="tk">Ответственность за теракт — с 14 лет</span><span class="tk-d">✦</span>
+    <span class="tk">Ст. 282.2: до 12 лет за организацию деятельности запрещённой организации</span><span class="tk-d">✦</span>
+    <span class="tk">Ложное сообщение о теракте (ст. 207) — до 10 лет</span><span class="tk-d">✦</span>
+    <span class="tk">Показ экстремистской символики — ст. 20.3 КоАП, при повторе возможна уголовная статья</span><span class="tk-d">✦</span>
+    <span class="tk">Нашли подозрительный предмет — не трогать, звонить 112</span><span class="tk-d">✦</span>
+    <span class="tk">Сроки давности по ряду террористических составов не применяются</span><span class="tk-d">✦</span>
+    <!-- дубликат для бесшовной ленты -->
+    <span class="tk">Ст. 205 УК РФ: от 10 лет до пожизненного лишения свободы</span><span class="tk-d">✦</span>
+    <span class="tk">Ответственность за теракт — с 14 лет</span><span class="tk-d">✦</span>
+    <span class="tk">Ст. 282.2: до 12 лет за организацию деятельности запрещённой организации</span><span class="tk-d">✦</span>
+    <span class="tk">Ложное сообщение о теракте (ст. 207) — до 10 лет</span><span class="tk-d">✦</span>
+    <span class="tk">Показ экстремистской символики — ст. 20.3 КоАП, при повторе возможна уголовная статья</span><span class="tk-d">✦</span>
+    <span class="tk">Нашли подозрительный предмет — не трогать, звонить 112</span><span class="tk-d">✦</span>
+    <span class="tk">Сроки давности по ряду террористических составов не применяются</span><span class="tk-d">✦</span>
+  </div>
+</div>
+
+<!-- ================= 01 ПОНЯТИЯ ================= -->
+<section class="sec" id="concepts">
+  <div class="container">
+    <div class="sec-kicker"><span class="sec-no">01 /</span></div>
+    <h2 class="sec-title lm"><span>Что говорит закон</span></h2>
+    <p class="sec-sub">Два понятия часто смешивают, но у каждого — свой закон, свои признаки и свои статьи УК РФ.</p>
+
+    <div class="concepts">
+      <article class="concept ter" data-rv>
+        <div class="concept-head">
+          <h3>Терроризм</h3>
+          <span class="law">ФЗ №35 · УК РФ, гл. 24 и др.</span>
+        </div>
+        <div class="concept-body">
+          <blockquote>«Идеология насилия и практика воздействия на принятие решений… связанные с устрашением населения».</blockquote>
+          <h4>Характерные признаки</h4>
+          <ul class="marks">
+            <li>Устрашение людей — главный инструмент давления.</li>
+            <li>Насилие или прямая угроза: взрывы, поджоги, захват заложников, нападения.</li>
+            <li>Цель — повлиять на решения органов власти или международных организаций.</li>
+            <li>Расчёт на публичность и резонанс: террору нужен страх окружающих.</li>
+          </ul>
+          <div class="fact"><b>Важно:</b> по ряду террористических составов сроки давности не применяются — ответственность наступает независимо от того, сколько лет прошло.</div>
+        </div>
+      </article>
+
+      <article class="concept ext" data-rv style="--d:.15s">
+        <div class="concept-head">
+          <h3>Экстремизм</h3>
+          <span class="law">ФЗ №114 · КоАП · УК РФ, гл. 29</span>
+        </div>
+        <div class="concept-body">
+          <blockquote>«Деятельность, направленная на насильственное изменение основ конституционного строя, возбуждение розни и иные деяния».</blockquote>
+          <h4>Формы экстремистской деятельности</h4>
+          <ul class="chips">
+            <li>насильственное изменение строя</li>
+            <li>возбуждение розни</li>
+            <li>пропаганда исключительности</li>
+            <li>экстремистская символика</li>
+            <li>публичные призывы</li>
+            <li>производство и распространение материалов</li>
+            <li>финансирование</li>
+            <li>воспрепятствование работе органов власти</li>
+          </ul>
+          <div class="fact"><b>Важно:</b> перечень экстремистских материалов ведёт Минюст. За их распространение сначала грозит административная ответственность, при повторе — уголовная.</div>
+        </div>
+      </article>
+    </div>
+
+    <div class="relate" data-rv>
+      <div class="sign">⇄</div>
+      <p>Экстремизм — более широкое понятие: он может ограничиваться идеологией, пропагандой и символикой. Терроризм — <em>крайняя, насильственная форма экстремизма</em>. Любой терроризм экстремистен по природе, но не всякий экстремизм доходит до террора.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 ОТВЕТСТВЕННОСТЬ ================= -->
+<section class="sec dark" id="responsibility">
+  <div class="container">
+    <div class="sec-kicker"><span class="sec-no">02 /</span></div>
+    <h2 class="sec-title lm"><span>Статьи и сроки</span></h2>
+    <p class="sec-sub">Уголовный кодекс предусматривает за терроризм одни из самых строгих наказаний в стране. В конце 2024 года санкции за преступления экстремистской направленности были дополнительно ужесточены.</p>
+
+    <div class="resp-grid">
+      <div class="resp-left">
+        <p>Помимо самого срока осуждённых ждут долгосрочные последствия, которые действуют и после освобождения.</p>
+        <div class="age-block">
+          <div class="row"><span class="a">14</span><span class="d">лет — ответственность за ст. 205, 205.1–205.5, 206, 207, 211 и другие террористические составы (ст. 20 УК РФ).</span></div>
+          <div class="row"><span class="a">16</span><span class="d">лет — общий возраст ответственности за большинство экстремистских составов.</span></div>
+        </div>
+        <ul class="conseq">
+          <h4>Последствия, кроме срока</h4>
+          <li>Включение в перечень террористов и экстремистов — блокировка счетов и карт.</li>
+          <li>Конфискация имущества и средств, использованных для преступления (ст. 104.1 УК РФ).</li>
+          <li>Запрет на участие в массовых мероприятиях.</li>
+          <li>Закрытая дорога на госслужбу, в силовые структуры и к работе с детьми.</li>
+          <li>Ограничения по УДО по тяжким составам.</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-filter="all">Все составы</button>
+          <button class="tab" data-filter="ter">Терроризм</button>
+          <button class="tab" data-filter="ext">Экстремизм</button>
+          <button class="tab" data-filter="adj">Смежные</button>
+        </div>
+
+        <div id="rows">
+          <article class="row" data-cat="ter" data-rv>
+            <div class="row-art">ст. 205<span class="cat">терроризм</span></div>
+            <div class="row-main">
+              <h4>Террористический акт</h4>
+              <p class="desc">Взрыв, поджог или иные действия, устрашающие население и создающие опасность гибели людей.</p>
+              <span class="pen-label">от 10 лет — до пожизненного лишения свободы</span>
+              <div class="pen-bar"><i class="life" style="--w:100%"></i></div>
+            </div>
+            <div class="row-max life">пожизн.<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ter" data-rv>
+            <div class="row-art">ст. 205.1<span class="cat">терроризм</span></div>
+            <div class="row-main">
+              <h4>Содействие террористической деятельности</h4>
+              <p class="desc">Финансирование, снабжение оружием, вербовка, вовлечение в совершение терактов.</p>
+              <span class="pen-label">до пожизненного лишения свободы</span>
+              <div class="pen-bar"><i class="life" style="--w:100%"></i></div>
+            </div>
+            <div class="row-max life">пожизн.<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ter" data-rv>
+            <div class="row-art">ст. 205.2<span class="cat">терроризм</span></div>
+            <div class="row-main">
+              <h4>Призывы, оправдание и пропаганда терроризма</h4>
+              <p class="desc">В том числе в интернете и СМИ. «Просто пост» или «просто репост» — уже состав.</p>
+              <span class="pen-label">штраф до 1 млн ₽ либо до 7 лет лишения свободы</span>
+              <div class="pen-bar"><i style="--w:28%"></i></div>
+            </div>
+            <div class="row-max">до 7 лет<small>или штраф</small></div>
+          </article>
+
+          <article class="row" data-cat="ter" data-rv>
+            <div class="row-art">ст. 205.3<span class="cat">терроризм</span></div>
+            <div class="row-main">
+              <h4>Прохождение обучения в террористических целях</h4>
+              <p class="desc">Приобретение навыков изготовления взрывных устройств, обращения с оружием «для террора».</p>
+              <span class="pen-label">от 15 до 20 лет либо пожизненное лишение свободы</span>
+              <div class="pen-bar"><i class="life" style="--w:100%"></i></div>
+            </div>
+            <div class="row-max life">пожизн.<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ter" data-rv>
+            <div class="row-art">ст. 205.4–5.5<span class="cat">терроризм</span></div>
+            <div class="row-main">
+              <h4>Террористическое сообщество и террористическая организация</h4>
+              <p class="desc">Создание, руководство и участие. Ответственность наступает за сам факт членства.</p>
+              <span class="pen-label">от 10 до 20 лет либо пожизненное лишение свободы</span>
+              <div class="pen-bar"><i class="life" style="--w:100%"></i></div>
+            </div>
+            <div class="row-max life">пожизн.<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ter" data-rv>
+            <div class="row-art">ст. 205.6<span class="cat">терроризм</span></div>
+            <div class="row-main">
+              <h4>Несообщение о преступлении террористической направленности</h4>
+              <p class="desc">Достоверно знали о готовящемся теракте и не сообщили — это отдельный состав.</p>
+              <span class="pen-label">штраф до 100 тыс. ₽ либо до 1 года лишения свободы</span>
+              <div class="pen-bar"><i style="--w:6%"></i></div>
+            </div>
+            <div class="row-max">до 1 года<small>или штраф</small></div>
+          </article>
+
+          <article class="row" data-cat="ter" data-rv>
+            <div class="row-art">ст. 206<span class="cat">терроризм</span></div>
+            <div class="row-main">
+              <h4>Захват заложника</h4>
+              <p class="desc">Удержание людей в целях понуждения государства или организаций к действиям.</p>
+              <span class="pen-label">от 8 до 12 лет; при тяжких последствиях — 15–20 лет либо пожизненно</span>
+              <div class="pen-bar"><i class="life" style="--w:100%"></i></div>
+            </div>
+            <div class="row-max life">пожизн.<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ter" data-rv>
+            <div class="row-art">ст. 207<span class="cat">терроризм</span></div>
+            <div class="row-main">
+              <h4>Заведомо ложное сообщение об акте терроризма</h4>
+              <p class="desc">То самое «минирование» школ и торговых центров «ради шутки».</p>
+              <span class="pen-label">до 3 лет; при тяжких последствиях — до 10 лет</span>
+              <div class="pen-bar"><i style="--w:40%"></i></div>
+            </div>
+            <div class="row-max">до 10 лет<small>+ возмещение убытков</small></div>
+          </article>
+
+          <article class="row" data-cat="ter" data-rv>
+            <div class="row-art">ст. 208<span class="cat">терроризм</span></div>
+            <div class="row-main">
+              <h4>Незаконное вооружённое формирование</h4>
+              <p class="desc">Создание, руководство или участие в бандформированиях.</p>
+              <span class="pen-label">организация — от 8 до 15 лет; участие — от 6 до 12 лет</span>
+              <div class="pen-bar"><i style="--w:60%"></i></div>
+            </div>
+            <div class="row-max">до 15 лет<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ter" data-rv>
+            <div class="row-art">ст. 211<span class="cat">терроризм</span></div>
+            <div class="row-main">
+              <h4>Угон воздушного, водного судна, ж/д состава</h4>
+              <p class="desc">Захват транспорта, сопряжённый с насилием или угрозой его применения.</p>
+              <span class="pen-label">от 8 до 15 лет лишения свободы</span>
+              <div class="pen-bar"><i style="--w:60%"></i></div>
+            </div>
+            <div class="row-max">до 15 лет<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ext" data-rv>
+            <div class="row-art">ст. 280<span class="cat">экстремизм</span></div>
+            <div class="row-main">
+              <h4>Публичные призывы к экстремистской деятельности</h4>
+              <p class="desc">В том числе в интернете и СМИ. Санкция ужесточена поправками 2024 года.</p>
+              <span class="pen-label">до 5 лет лишения свободы</span>
+              <div class="pen-bar"><i style="--w:20%"></i></div>
+            </div>
+            <div class="row-max">до 5 лет<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ext" data-rv>
+            <div class="row-art">ст. 280.1<span class="cat">экстремизм</span></div>
+            <div class="row-main">
+              <h4>Призывы к нарушению территориальной целостности</h4>
+              <p class="desc">Публичные призывы к отчуждению части территории страны.</p>
+              <span class="pen-label">до 6 лет лишения свободы</span>
+              <div class="pen-bar"><i style="--w:24%"></i></div>
+            </div>
+            <div class="row-max">до 6 лет<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ext" data-rv>
+            <div class="row-art">ст. 282<span class="cat">экстремизм</span></div>
+            <div class="row-main">
+              <h4>Возбуждение ненависти либо вражды</h4>
+              <p class="desc">Уголовная ответственность — при повторе в течение года после административного наказания (ст. 20.3.1 КоАП).</p>
+              <span class="pen-label">штраф 300–600 тыс. ₽ либо до 5 лет лишения свободы</span>
+              <div class="pen-bar"><i style="--w:20%"></i></div>
+            </div>
+            <div class="row-max">до 5 лет<small>или штраф</small></div>
+          </article>
+
+          <article class="row" data-cat="ext" data-rv>
+            <div class="row-art">ст. 282.1<span class="cat">экстремизм</span></div>
+            <div class="row-main">
+              <h4>Организация экстремистского сообщества</h4>
+              <p class="desc">Создание и руководство группой, готовящей преступления экстремистской направленности.</p>
+              <span class="pen-label">организатору — до 10 лет лишения свободы</span>
+              <div class="pen-bar"><i style="--w:40%"></i></div>
+            </div>
+            <div class="row-max">до 10 лет<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ext" data-rv>
+            <div class="row-art">ст. 282.2<span class="cat">экстремизм</span></div>
+            <div class="row-main">
+              <h4>Организация деятельности запрещённой экстремистской организации</h4>
+              <p class="desc">Ответственность — за сам факт продолжения деятельности организации, признанной судом экстремистской.</p>
+              <span class="pen-label">организатору — до 12 лет; участникам — до 8 лет</span>
+              <div class="pen-bar"><i style="--w:48%"></i></div>
+            </div>
+            <div class="row-max">до 12 лет<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="ext" data-rv>
+            <div class="row-art">ст. 282.3<span class="cat">экстремизм</span></div>
+            <div class="row-main">
+              <h4>Финансирование экстремистской деятельности</h4>
+              <p class="desc">Сбор и передача средств, заведомо предназначенных для экстремизма.</p>
+              <span class="pen-label">до 10 лет лишения свободы</span>
+              <div class="pen-bar"><i style="--w:40%"></i></div>
+            </div>
+            <div class="row-max">до 10 лет<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="adj" data-rv>
+            <div class="row-art">ст. 277<span class="cat">смежные</span></div>
+            <div class="row-main">
+              <h4>Посягательство на жизнь государственного деятеля</h4>
+              <p class="desc">Преступления против государственной власти, часто связанные с террористическими методами.</p>
+              <span class="pen-label">от 12 до 20 лет либо пожизненное лишение свободы</span>
+              <div class="pen-bar"><i class="life" style="--w:100%"></i></div>
+            </div>
+            <div class="row-max life">пожизн.<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="adj" data-rv>
+            <div class="row-art">ст. 278<span class="cat">смежные</span></div>
+            <div class="row-main">
+              <h4>Насильственный захват власти</h4>
+              <p class="desc">Действия, направленные на захват власти в нарушение Конституции, совершённые с насилием.</p>
+              <span class="pen-label">от 12 до 20 лет лишения свободы</span>
+              <div class="pen-bar"><i style="--w:80%"></i></div>
+            </div>
+            <div class="row-max">до 20 лет<small>макс. санкция</small></div>
+          </article>
+
+          <article class="row" data-cat="adj" data-rv>
+            <div class="row-art">ст. 279<span class="cat">смежные</span></div>
+            <div class="row-main">
+              <h4>Вооружённый мятеж</h4>
+              <p class="desc">Организация мятежа в целях свержения или насильственного изменения конституционного строя.</p>
+              <span class="pen-label">от 12 до 20 лет лишения свободы</span>
+              <div class="pen-bar"><i style="--w:80%"></i></div>
+            </div>
+            <div class="row-max">до 20 лет<small>макс. санкция</small></div>
+          </article>
+        </div>
+
+        <div class="koap" data-rv>
+          <h4>Административная ответственность — первый шаг к уголовной</h4>
+          <div class="koap-grid">
+            <div class="koap-item">
+              <div class="k">Ст. 20.3 КоАП</div>
+              <p>Пропаганда и публичный показ экстремистской символики: штраф 1–2 тыс. ₽ либо арест до 15 суток с конфискацией предмета.</p>
+            </div>
+            <div class="koap-item">
+              <div class="k">Ст. 20.29 КоАП</div>
+              <p>Массовое изготовление и распространение материалов из перечня экстремистских Минюста: штраф 1–3 тыс. ₽ либо арест до 15 суток.</p>
+            </div>
+          </div>
+          <p class="warn"><b>Важно:</b> административное наказание — не «просто штраф». Повтор в течение года по ряду составов превращает его в уголовное дело.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 СРАВНЕНИЕ ================= -->
+<section class="sec" id="compare">
+  <div class="container">
+    <div class="sec-kicker"><span class="sec-no">03 /</span></div>
+    <h2 class="sec-title lm"><span>Сходства и отличия</span></h2>
+    <p class="sec-sub">Переключайте режим, чтобы увидеть, что у этих явлений общего и чем они принципиально различаются.</p>
+
+    <div class="switch">
+      <button class="sw-btn active" data-panel="sim">Сходства</button>
+      <button class="sw-btn" data-panel="diff">Отличия</button>
+    </div>
+
+    <div class="panel show" id="panel-sim">
+      <div class="sim-grid">
+        <div class="sim" data-rv><span class="num">01</span><div><h5>Идеология ненависти</h5><p>Оба явления строятся на идее превосходства одних групп над другими и противопоставлении «своих» и «чужих».</p></div></div>
+        <div class="sim" data-rv style="--d:.08s"><span class="num">02</span><div><h5>Пропаганда и вербовка в сети</h5><p>Соцсети, мессенджеры, закрытые каналы и игровые чаты — основное поле и для радикализации, и для рекрутинга.</p></div></div>
+        <div class="sim" data-rv style="--d:.16s"><span class="num">03</span><div><h5>Запрет финансирования</h5><p>Финансирование и терроризма, и экстремизма — самостоятельное уголовное преступление.</p></div></div>
+        <div class="sim" data-rv style="--d:.24s"><span class="num">04</span><div><h5>Реальные сроки</h5><p>За оба вида деяний предусмотрены административная и уголовная ответственность — вплоть до пожизненного лишения свободы.</p></div></div>
+        <div class="sim" data-rv style="--d:.32s"><span class="num">05</span><div><h5>Общий объект посягательства</h5><p>Безопасность граждан, общественное согласие и стабильность государства.</p></div></div>
+        <div class="sim" data-rv style="--d:.4s"><span class="num">06</span><div><h5>Единая система противодействия</h5><p>Против обоих явлений работают одни и те же структуры: НАК, ФСБ, МВД, прокуратура.</p></div></div>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-diff">
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Критерий</th><th>Терроризм</th><th>Экстремизм</th></tr></thead>
+          <tbody>
+            <tr><td>Суть</td><td>Практика насильственных действий и устрашения</td><td>Идеология и деятельность, включая ненасильственные формы: символы, призывы, материалы</td></tr>
+            <tr><td>Базовый закон</td><td>ФЗ №35 «О противодействии терроризму»</td><td>ФЗ №114 «О противодействии экстремистской деятельности»</td></tr>
+            <tr><td>Цель</td><td>Повлиять на решения власти через страх</td><td>Изменить существующий порядок, возбудить рознь</td></tr>
+            <tr><td>Методы</td><td>Взрывы, захваты, нападения — всегда насилие или его угроза</td><td>От пропаганды и символики до вооружённых действий</td></tr>
+            <tr><td>Типовое наказание</td><td>От длительных сроков до пожизненного лишения свободы</td><td>От административного штрафа до длительных сроков</td></tr>
+            <tr><td>Возраст ответственности</td><td>По основным статьям — с 14 лет</td><td>Как правило — с 16 лет</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <p class="verdict" data-rv>Вывод: любой терроризм экстремистен по природе, но не любой экстремизм террористичен. <b>Терроризм — это экстремизм, взявший в руки оружие.</b></p>
+  </div>
+</section>
+
+<!-- ================= 04 ПРОФИЛАКТИКА ================= -->
+<section class="sec" id="prevention">
+  <div class="container">
+    <div class="sec-kicker"><span class="sec-no">04 /</span></div>
+    <h2 class="sec-title lm"><span>Как происходит вовлечение</span></h2>
+    <p class="sec-sub">Вербовка давно ушла в интернет. Сценарий почти всегда одинаковый и занимает пять шагов — распознав их, можно остановиться.</p>
+
+    <div class="steps">
+      <div class="step" data-rv><div class="step-no">01</div><div><h4>Приманка</h4><p>Провокационный контент: ролики о насилии, образы «мстителей», сообщества, обещающие «простые ответы» и «правду о врагах».</p></div></div>
+      <div class="step" data-rv style="--d:.08s"><div class="step-no">02</div><div><h4>Контакт</h4><p>«Дружелюбный незнакомец»: личные сообщения, комментарии, игровые чаты. Разговоры о несправедливости, лесть: «ты не такой, как остальные».</p></div></div>
+      <div class="step" data-rv style="--d:.16s"><div class="step-no">03</div><div><h4>Изоляция</h4><p>Вербовщик убеждает не доверять семье, школе и друзьям: «тебя никто не понимает, кроме нас». Цель — оборвать реальные связи.</p></div></div>
+      <div class="step" data-rv style="--d:.24s"><div class="step-no">04</div><div><h4>Тест</h4><p>Небольшие «задания»: репост, размещение символа, фотография объекта. Человек уже нарушает КоАП или УК и становится «связанным».</p><span class="risk">здесь уже наступает ответственность</span></div></div>
+      <div class="step" data-rv style="--d:.32s"><div class="step-no">05</div><div><h4>Преступление</h4><p>«Задание»: передача средств, оружия, поджог, нападение. Финал этого шага всегда один — долгий срок или гибель.</p><span class="risk">точка невозврата</span></div></div>
+    </div>
+
+    <div class="two-col">
+      <div class="flag-card red" data-rv>
+        <div class="fc-head">Красные флаги — у себя или у близкого</div>
+        <ul>
+          <li>Резкая смена круга общения, скрытность, новые «друзья», которых никто не видел.</li>
+          <li>Агрессивные разговоры о «врагах» по национальному, религиозному или политическому признаку.</li>
+          <li>Интерес к изготовлению взрывных устройств и оружию «на практике».</li>
+          <li>Оправдание терактов «высшей целью» или «возмездием».</li>
+          <li>Увлечение радикальными каналами и закрытыми чатами.</li>
+        </ul>
+      </div>
+      <div class="flag-card green" data-rv style="--d:.12s">
+        <div class="fc-head">Что делать</div>
+        <ul>
+          <li>Не спорить агрессивно — задавать вопросы, возвращать к реальным людям и событиям.</li>
+          <li>Обратиться к взрослому, которому доверяете: родитель, педагог, школьный психолог.</li>
+          <li>Позвонить на телефон доверия — разговор анонимный и бесплатный.</li>
+          <li>Сообщить в МВД или ФСБ, если знаете о готовящемся преступлении: добросовестный сигнал не наказывается.</li>
+          <li>Не хранить и не пересылать радикальные материалы — это само по себе состав.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 КОНТАКТЫ ================= -->
+<section class="sec alert" id="alert">
+  <div class="container">
+    <div class="sec-kicker"><span class="sec-no">05 /</span></div>
+    <h2 class="sec-title lm"><span>Куда обращаться</span></h2>
+    <p class="sec-sub">Сообщение можно сделать анонимно. Добросовестный сигнал о подозрении не наказывается, даже если тревога не подтвердилась, — наказывается только заведомо ложный донос (ст. 306 УК РФ).</p>
+
+    <div class="alert-grid">
+      <div class="rules" data-rv>
+        <h3>Нашли подозрительный предмет</h3>
+        <ol>
+          <li>Не трогайте, не вскрывайте и не передвигайте его.</li>
+          <li>Не пользуйтесь телефоном вблизи предмета — отойдите на безопасное расстояние.</li>
+          <li>Предупредите окружающих и отведите людей в сторону.</li>
+          <li>Позвоните 112 и точно назовите место и время обнаружения.</li>
+          <li>Дождитесь спецслужб и расскажите всё, что видели.</li>
+        </ol>
+        <p class="alert-note"><b>Помните:</b> у взрывных устройств нет «внешности игрушки» — они маскируются под сумки, коробки, телефоны, игрушки.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact" data-rv><div class="num">112</div><div class="who">Единая служба спасения</div><p>Угроза прямо сейчас: подозрительный предмет, нападение, эвакуация.</p></div>
+        <div class="contact" data-rv style="--d:.08s"><div class="num">102</div><div class="who">Полиция</div><p>Свидетели подготовки преступления, радикальная агитация, подозрительные лица.</p></div>
+        <div class="contact" data-rv style="--d:.16s"><div class="num">8 800 224-22-22</div><div class="who">Горячая линия ФСБ России</div><p>Информация о террористических угрозах. Круглосуточно, звонок бесплатный.</p></div>
+        <div class="contact" data-rv style="--d:.24s"><div class="num">8 495 626-31-46</div><div class="who">Горячая линия НАК</div><p>Национальный антитеррористический комитет — приём сведений о угрозах.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Закон и ответственность</div>
+        <p>Материал подготовлен в просветительских целях: помочь распознать угрозу, понимать правовые последствия и знать, куда обращаться. Не является юридической консультацией. Санкции указаны в действующей редакции УК РФ с учётом поправок конца 2024 года — точные формулировки проверяйте по актуальной редакции кодекса.</p>
+      </div>
+      <div>
+        <h5>Источники</h5>
+        <ul>
+          <li>Уголовный кодекс РФ (действующая редакция)</li>
+          <li>ФЗ №35-ФЗ от 06.03.2006 «О противодействии терроризму»</li>
+          <li>ФЗ №114-ФЗ от 25.07.2002 «О противодействии экстремистской деятельности»</li>
+          <li>КоАП РФ, ст. 20.3, 20.29, 20.3.1</li>
+          <li>Материалы Национального антитеррористического комитета (НАК)</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Если нужна помощь</h5>
+        <ul>
+          <li>Единый номер экстренных служб — 112</li>
+          <li>Полиция — 102</li>
+          <li>Горячая линия ФСБ — 8 800 224-22-22</li>
+          <li>Горячая линия НАК — 8 495 626-31-46</li>
+        </ul>
+        <p style="margin-top:12px">Если вам или близкому человеку нужна помощь в выходе из радикальной среды — обратитесь к психологу или на бесплатный телефон доверия.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Просветительский проект · декабрь 2026</span>
+      <span>Сделано, чтобы об этом узнали заранее</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop">↑ Наверх</button>
+
+<script>
+(function(){
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- scramble decode ---------- */
+  const GLYPHS = '█▓▒░<>/#%&§@«»';
+  function scramble(el){
+    const finalText = el.dataset.text || el.textContent;
+    if(reduced){ el.textContent = finalText; return; }
+    let frame = 0;
+    const total = Math.max(24, finalText.length * 3);
+    function tick(){
+      const progress = frame / total;
+      const revealCount = Math.floor(progress * finalText.length);
+      let out = '';
+      for(let i = 0; i < finalText.length; i++){
+        if(i < revealCount || finalText[i] === ' ') out += finalText[i];
+        else out += GLYPHS[Math.floor(Math.random() * GLYPHS.length)];
+      }
+      el.textContent = out;
+      frame++;
+      if(frame <= total) requestAnimationFrame(tick);
+      else el.textContent = finalText;
+    }
+    tick();
+  }
+  document.querySelectorAll('.scr').forEach((el, i) => {
+    setTimeout(() => scramble(el), 300 + i * 350);
+  });
+
+  /* ---------- reveal on scroll ---------- */
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: .12 });
+  document.querySelectorAll('[data-rv], .lm').forEach(el => io.observe(el));
+
+  /* ---------- stamps ---------- */
+  const stampIO = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting){ e.target.classList.add('in'); stampIO.unobserve(e.target); }
+    });
+  }, { threshold: .5 });
+  document.querySelectorAll('[data-stamp]').forEach(el => stampIO.observe(el));
+
+  /* ---------- counters ---------- */
+  const cntIO = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(!e.isIntersecting) return;
+      const el = e.target, target = parseInt(el.dataset.count, 10);
+      cntIO.unobserve(el);
+      if(reduced){ el.textContent = target; return; }
+      const start = performance.now(), dur = 1200;
+      function step(t){
+        const p = Math.min((t - start) / dur, 1);
+        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }, { threshold: .6 });
+  document.querySelectorAll('[data-count]').forEach(el => cntIO.observe(el));
+
+  /* ---------- article filter tabs ---------- */
+  const tabs = document.querySelectorAll('.tab');
+  const rows = document.querySelectorAll('#rows .row');
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    tabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const f = tab.dataset.filter;
+    rows.forEach(r => {
+      const show = f === 'all' || r.dataset.cat === f;
+      if(show){
+        r.style.display = '';
+        requestAnimationFrame(() => requestAnimationFrame(() => r.classList.remove('row-hide')));
+      } else {
+        r.classList.add('row-hide');
+        setTimeout(() => { if(r.classList.contains('row-hide')) r.style.display = 'none'; }, 240);
+      }
+    });
+  }));
+
+  /* ---------- compare switch ---------- */
+  const swBtns = document.querySelectorAll('.sw-btn');
+  const panels = { sim: document.getElementById('panel-sim'), diff: document.getElementById('panel-diff') };
+  swBtns.forEach(b => b.addEventListener('click', () => {
+    swBtns.forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    const p = b.dataset.panel;
+    Object.entries(panels).forEach(([key, el]) => el.classList.toggle('show', key === p));
+  }));
+
+  /* ---------- back to top ---------- */
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 700);
+  }, { passive: true });
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }));
+})();
+</script>
+</body>
+</html>
